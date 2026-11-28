@@ -1,6 +1,6 @@
 # KumpulanScraper
 
-Kumpulan **1.000 skrip Node.js** untuk mencari data publik, menjelajahi katalog, mengambil tautan media, dan membuat konten. Lihat daftar file di [`scrapers/`](scrapers/).
+Kumpulan **1.014 skrip Node.js** untuk mencari data publik, menjelajahi katalog, mengambil tautan media, membuat konten, dan berbagi file. Lihat daftar file di [`scrapers/`](scrapers/).
 
 ## Kategori
 
@@ -17,7 +17,8 @@ Jumlah berikut menggabungkan semua penyedia. Setiap file `scrape-*.js` dihitung 
 | Media & unduhan | 103 | Metadata dan tautan audio, video, atau file |
 | Islami & budaya | 60 | Al-Qur'an, jadwal salat, aksara Jawa, museum, sastra |
 | [Skrip lama](scrapers/legacy/) | 47 | Beragam fitur; sebagian perlu dependensi tambahan |
-| **Total** | **1.000** | |
+| [Uploader/CDN](scrapers/uploader/cdn/) | 14 | Katalog 57 provider dan 13 uploader file |
+| **Total** | **1.014** | |
 
 ## Cara Pakai
 
@@ -45,6 +46,15 @@ Semua skrip Kyio memakai satu `KYIO_API_KEY`. Atur di environment, atau isi di `
 ```sh
 node --env-file=.env scrapers/kyio/search/scrape-wikipedia.js --q Indonesia
 ```
+
+Katalog [Uploader/CDN](scrapers/uploader/cdn/) memakai snapshot lokal. `--live` membaca ulang `http://localhost:3000/providers.js`; `--uploaders` hanya menampilkan provider yang memiliki skrip unggah. Membaca katalog tidak mengirim file.
+
+```sh
+node scrapers/uploader/cdn/scrape-katalog.js --uploaders --retention temporary
+node scrapers/uploader/cdn/scrape-litterbox.js --file ./foto.png --expiry 1h
+```
+
+Perintah kedua **mengirim file ke layanan publik**. Unggah hanya file yang boleh dibagikan, simpan salinan sendiri, dan periksa aturan provider: misalnya, Catbox dan Litterbox mensyaratkan izin untuk penggunaan komersial.
 
 ## Pengujian
 
