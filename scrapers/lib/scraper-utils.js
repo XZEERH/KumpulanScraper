@@ -265,6 +265,10 @@ function endpointModule(url, {
             if (!rule.queryKeys.includes(key)) target.searchParams.delete(key);
           }
           values[name] = target.href;
+        } else if (rule.type === 'boolean') {
+          const flag = typeof value === 'boolean' ? String(value) : text(value, name).toLowerCase();
+          if (flag !== 'true' && flag !== 'false') throw new Error(`${name} harus true atau false`);
+          values[name] = flag;
         } else if (rule.choices) {
           const selected = text(value, name).toLowerCase();
           const canonical = rule.choices.find((option) => option.toLowerCase() === selected);
@@ -307,6 +311,7 @@ function endpointModule(url, {
     const flags = parameters.map(([name, rule]) => {
       const value = rule.choices?.join('|') ?? (rule.type === 'image-url' ? 'URL gambar publik'
         : rule.type === 'https-url' ? 'URL HTTPS'
+        : rule.type === 'boolean' ? 'true|false'
         : rule.min === undefined ? 'teks' : `${rule.min}-${rule.max}`);
       const flag = `--${name} <${value}>`;
       return rule.required ? flag : `[${flag}]`;

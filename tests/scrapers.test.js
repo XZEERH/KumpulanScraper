@@ -57,7 +57,7 @@ const nexrayFiles = readdirSync(join(root, 'scrapers/nexray'), { withFileTypes: 
   .filter((entry) => entry.isFile() && /^scrape-.+\.js$/.test(entry.name))
   .map((entry) => relative(root, join(entry.parentPath, entry.name)).split(sep).join('/')).sort();
 const documentedFiles = readdirSync(join(root, 'scrapers'), { withFileTypes: true })
-  .filter((entry) => entry.isDirectory() && ['ikhlas', 'azbry', 'prexzy', 'public-data'].includes(entry.name))
+  .filter((entry) => entry.isDirectory() && ['ikhlas', 'azbry', 'prexzy', 'public-data', 'snowping'].includes(entry.name))
   .flatMap((entry) => readdirSync(join(root, 'scrapers', entry.name), { withFileTypes: true, recursive: true }))
   .filter((entry) => entry.isFile() && /^scrape-.+\.js$/.test(entry.name))
   .map((entry) => relative(root, join(entry.parentPath, entry.name)).split(sep).join('/')).sort();
@@ -258,6 +258,87 @@ test('Documented API accepts raw JSON, validated images, and plain text', async 
   assert.deepEqual((await image.scrape()).data, { mimeType: 'image/png', base64: png.toString('base64') });
   assert.equal((await style.scrape()).data, 'Hello world');
   assert.equal(calls.length, 3);
+});
+
+test('Snowping status returns only aggregate service fields', async (t) => {
+  const { snowpingStatus } = require('../scrapers/snowping/information/scrape-status');
+  const summary = { status: 'Running', totalEndpoint: 284, totalMenu: 15 };
+  const calls = mockHTTP(t, () => ({ ...summary, recentLogs: ['private fixture'], users: ['user fixture'], system: { internal: true } }));
+  assert.deepEqual((await snowpingStatus()).data, summary);
+  assert.equal(calls[0].url.href, 'https://api.snowping.cfd/api/status');
+});
+
+test('Snowping downloaders validate public post URLs and return links without fetching media', async (t) => {
+  const { snowpingTikTok } = require('../scrapers/snowping/downloader/scrape-tiktok');
+  const { snowpingInstagram } = require('../scrapers/snowping/downloader/scrape-instagram');
+  const { snowpingYouTube } = require('../scrapers/snowping/downloader/scrape-youtube');
+  const media = 'https://media.example.net/clip.mp4';
+  const fixtures = {
+    tiktok: { play: media }, instagram: { status: true, media }, youtube: { video: { title: 'Sample' }, download: { url: media } }
+  };
+  const calls = mockHTTP(t, url => ({ status: 200, result: fixtures[url.pathname.split('/').pop()] }));
+  const watch = 'https://www.youtube.com/watch?v=aqz-KE-bpKQ';
+  assert.equal((await snowpingYouTube({ url: watch, format: 'zip' })).status, false);
+  assert.equal((await snowpingInstagram({ url: 'https://example.net/reel/123' })).status, false);
+  assert.equal((await snowpingTikTok({ url: 'https://www.tiktok.com/@tiktok' })).status, false);
+  assert.equal(calls.length, 0);
+  assert.deepEqual((await snowpingYouTube({ url: `${watch}&list=not-needed#chapter` })).data, fixtures.youtube);
+  assert.deepEqual([...calls[0].url.searchParams], [['url', watch], ['format', 'mp3']]);
+  assert.deepEqual((await snowpingInstagram({ url: 'https://www.instagram.com/reel/DRIwnlcko1Y/' })).data, fixtures.instagram);
+  assert.deepEqual((await snowpingTikTok({ url: 'https://www.tiktok.com/@tiktok/video/7106594312292453675' })).data, fixtures.tiktok);
+  assert.deepEqual(calls.map(({ url }) => url.pathname), ['/api/downloader/youtube', '/api/downloader/instagram', '/api/downloader/tiktok']);
+  assert.ok(calls.every(({ url, options }) => url.origin === 'https://api.snowping.cfd' && options.redirect === 'error'));
+});
+
+test('Snowping HDR requires a public image and rejects provider errors inside HTTP 200', async (t) => {
+  const { snowpingHdr } = require('../scrapers/snowping/imagehd/scrape-hdr');
+  const result = { image_url: 'https://media.example.net/hdr.png', info: { mimetype: 'image/png' } };
+  const calls = mockHTTP(t, url => ({ status: url.searchParams.get('url').endsWith('Example.jpg') ? 200 : 500, result }));
+  assert.equal((await snowpingHdr({ url: 'https://127.0.0.1/test.png' })).status, false);
+  assert.equal(calls.length, 0);
+  assert.deepEqual((await snowpingHdr({ url: 'https://upload.wikimedia.org/wikipedia/commons/a/a9/Example.jpg' })).data, result);
+  assert.equal((await snowpingHdr({ url: 'https://upload.wikimedia.org/wikipedia/commons/7/70/Example.png' })).status, false);
+  assert.equal(calls.length, 2);
+});
+
+test('Snowping chat normalizes answers and only continues a session when requested', async (t) => {
+  const { snowpingClaude } = require('../scrapers/snowping/aichat/scrape-aiclaude');
+  const { snowpingOpenAI } = require('../scrapers/snowping/aichat/scrape-openai');
+  const calls = mockHTTP(t, url => url.pathname.endsWith('/aiclaude')
+    ? { status: 200, result: { answer: 'Halo', sesiKey: 'test-session' }, auth: 'not for the client' }
+    : { status: 200, result: 'Hai' });
+  assert.equal((await snowpingClaude({ q: '' })).status, false);
+  assert.equal(calls.length, 0);
+  const first = await snowpingClaude({ q: 'Halo & selamat pagi', auth: 'not sent' });
+  assert.deepEqual(first.data, { text: 'Halo', session: 'test-session' });
+  assert.deepEqual([...calls[0].url.searchParams], [['q', 'Halo & selamat pagi']]);
+  assert.equal((await snowpingClaude({ q: 'Lanjut', session: first.data.session })).data.text, 'Halo');
+  assert.equal(calls[1].url.searchParams.get('session'), 'test-session');
+  assert.deepEqual((await snowpingOpenAI({ q: 'Halo' })).data, { text: 'Hai' });
+  assert.equal(calls[2].url.searchParams.has('session'), false);
+});
+
+test('Snowping DeepChat accepts explicit false and rejects nested errors or empty answers', async (t) => {
+  const { snowpingDeepChat } = require('../scrapers/snowping/aichat/scrape-deepchat');
+  const calls = mockHTTP(t, url => ({ status: 200, result: {
+    text: url.searchParams.get('prompt') === 'empty' ? '' : { error: { message: 'upstream unavailable' } }
+  } }));
+  assert.equal((await snowpingDeepChat({ prompt: 'test', webAccess: 'sometimes' })).status, false);
+  assert.equal((await snowpingDeepChat({ prompt: 'test', image: 'https://127.0.0.1/x.jpg' })).status, false);
+  assert.equal(calls.length, 0);
+  assert.equal((await snowpingDeepChat({ prompt: 'empty', webAccess: false })).status, false);
+  assert.equal(calls[0].url.searchParams.get('webAccess'), 'false');
+  assert.equal((await snowpingDeepChat({ prompt: 'error', webAccess: 'true' })).status, false);
+  assert.equal(calls[1].url.searchParams.get('webAccess'), 'true');
+});
+
+test('Snowping Spotify does not mistake a preview or cover for a download link', async (t) => {
+  const { snowpingDownloaderSpotify } = require('../scrapers/snowping/downloader/scrape-spotify');
+  const calls = mockHTTP(t, () => ({ status: 200, result: {
+    cover: 'https://media.example.net/cover.jpg', preview_url: 'https://media.example.net/preview.mp3'
+  } }));
+  assert.equal((await snowpingDownloaderSpotify({ url: 'https://open.spotify.com/track/3YUYKfk5i7mPBbtaYRKEcZ' })).status, false);
+  assert.equal(calls.length, 1);
 });
 
 test('Public data validates GitHub repository parameters before requesting a release', async (t) => {

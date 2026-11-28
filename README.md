@@ -1,6 +1,6 @@
 # KumpulanScraper
 
-Kumpulan **1.000 skrip Node.js** untuk mencari data publik, menjelajahi katalog, mengambil tautan media, dan membuat konten. Lihat daftar file di [`scrapers/`](scrapers/).
+Kumpulan **1.019 skrip Node.js** untuk mencari data publik, menjelajahi katalog, mengambil tautan media, dan membuat konten. Lihat daftar file di [`scrapers/`](scrapers/).
 
 ## Kategori
 
@@ -8,16 +8,16 @@ Jumlah berikut menggabungkan semua penyedia. Setiap file `scrape-*.js` dihitung 
 
 | Kategori | Skrip | Contoh fitur |
 | --- | ---: | --- |
-| AI & suara | 146 | Chat AI, transkripsi, text-to-speech |
+| AI & suara | 152 | Chat AI, ringkasan teks, transkripsi, text-to-speech |
 | Hiburan & gim | 145 | Anime, manga, kuis, referensi gim, jadwal TV |
 | Pencarian & katalog | 137 | Artikel, buku, dataset, paket, profil publik |
-| Gambar & desain | 122 | Canvas, stiker, poster, ilustrasi |
+| Gambar & desain | 123 | Canvas, stiker, poster, ilustrasi |
 | Utilitas | 121 | Konversi format, QR, zona waktu, versi perangkat lunak |
-| Berita & data publik | 119 | Berita, cuaca, gelombang laut, gempa, wilayah Indonesia |
-| Media & unduhan | 103 | Metadata dan tautan audio, video, atau file |
+| Berita & data publik | 120 | Berita, cuaca, gelombang laut, gempa, wilayah Indonesia |
+| Media & unduhan | 114 | Metadata dan tautan audio, video, atau file |
 | Islami & budaya | 60 | Al-Qur'an, jadwal salat, aksara Jawa, museum, sastra |
 | [Skrip lama](scrapers/legacy/) | 47 | Beragam fitur; sebagian perlu dependensi tambahan |
-| **Total** | **1.000** | |
+| **Total** | **1.019** | |
 
 ## Cara Pakai
 
