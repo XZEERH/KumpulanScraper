@@ -1,12 +1,11 @@
 /**
- * Name: tikosa-downloader
+ * Name: Tikosa Downloader (Tiktok Downloader)
  * Creator: Razeerh
  * Source: https://whatsapp.com/channel/0029VbCN4sQLo4hhDCkOHX1m
- * Base Web/Apps: https://tikosa.app/
+ * Base Web/Apps: https://tikosa(.)app/
  * Type: Scraper/JSON
- * Description: TikTok downloader engine (video, HD, watermark, audio, cover, photos) via direct TikWM API.
- * Date: 30-11-2026
- * Note: Reverse-engineered from tikosa.app providers.js. No browser needed. CLI: node scrape-tikosa.js "<tiktok-url>" [output.json]
+ * Description: TikTok downloader engine (video, HD, watermark, audio, cover, photo).
+ * Note: engine tikosa(.)app memanggil TikWM sebagai provider downloader nya. Btw Error fix sendiri.
  **/
 
 import { writeFileSync } from 'node:fs';
