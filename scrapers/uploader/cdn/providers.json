@@ -1,0 +1,1752 @@
+{
+  "source": "http://localhost:3000/providers.js",
+  "project": "https://github.com/NecRaul/lain-upload",
+  "providers": [
+    {
+      "id": "catbox",
+      "name": "Catbox",
+      "domain": "catbox.moe",
+      "url": "https://catbox.moe/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 200000000,
+      "maxSize": "200 MB",
+      "retentionKind": "conditional",
+      "retentionLabel": "2 tahun tanpa akses untuk upload anonim",
+      "account": "Opsional",
+      "api": "Tersedia",
+      "caution": false,
+      "features": [
+        "Upload anonim",
+        "Direct link",
+        "Akun opsional"
+      ],
+      "sources": [
+        {
+          "label": "FAQ resmi",
+          "url": "https://catbox.moe/faq.php"
+        },
+        {
+          "label": "API resmi",
+          "url": "https://catbox.moe/tools.php"
+        }
+      ]
+    },
+    {
+      "id": "litterbox",
+      "name": "Litterbox",
+      "domain": "litterbox.catbox.moe",
+      "url": "https://litterbox.catbox.moe/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 1000000000,
+      "maxSize": "1 GB",
+      "retentionKind": "temporary",
+      "retentionLabel": "1 jam, 12 jam, 1 hari, atau 3 hari",
+      "account": "Tidak diperlukan",
+      "api": "Tersedia",
+      "caution": false,
+      "features": [
+        "Expiry pilihan",
+        "Upload anonim",
+        "CORS"
+      ],
+      "sources": [
+        {
+          "label": "Homepage resmi",
+          "url": "https://litterbox.catbox.moe/"
+        },
+        {
+          "label": "API resmi",
+          "url": "https://litterbox.catbox.moe/tools.php"
+        }
+      ]
+    },
+    {
+      "id": "pomf",
+      "name": "Pomf",
+      "domain": "pomf.lain.la",
+      "url": "https://pomf.lain.la/",
+      "status": "active",
+      "statusLabel": "Aktif kembali",
+      "maxBytes": 1073741824,
+      "maxSize": "1 GiB",
+      "retentionKind": "permanent",
+      "retentionLabel": "Disimpan permanen",
+      "account": "Tidak diperlukan",
+      "api": "Tersedia",
+      "caution": false,
+      "features": [
+        "Permanen",
+        "Direct link",
+        "Upload anonim"
+      ],
+      "sources": [
+        {
+          "label": "FAQ resmi",
+          "url": "https://pomf.lain.la/f/faq.html"
+        },
+        {
+          "label": "Pengumuman kembali",
+          "url": "https://infrablog.lain.la/pomf-has-returned"
+        }
+      ]
+    },
+    {
+      "id": "uguu",
+      "name": "Uguu",
+      "domain": "uguu.se",
+      "url": "https://uguu.se/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 134217728,
+      "maxSize": "128 MiB",
+      "retentionKind": "temporary",
+      "retentionLabel": "3 jam",
+      "account": "Tidak diperlukan",
+      "api": "Tersedia",
+      "caution": false,
+      "features": [
+        "3 jam",
+        "Upload anonim",
+        "Direct link"
+      ],
+      "sources": [
+        {
+          "label": "Homepage resmi",
+          "url": "https://uguu.se/"
+        },
+        {
+          "label": "FAQ resmi",
+          "url": "https://uguu.se/faq"
+        }
+      ]
+    },
+    {
+      "id": "pone",
+      "name": "Pone",
+      "domain": "pone.rs",
+      "url": "https://pone.rs/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 1073741824,
+      "maxSize": "1 GiB",
+      "retentionKind": "permanent",
+      "retentionLabel": "Disimpan selamanya",
+      "account": "Tidak diperlukan",
+      "api": "Tersedia",
+      "caution": false,
+      "features": [
+        "Permanen",
+        "Upload anonim",
+        "Direct link"
+      ],
+      "sources": [
+        {
+          "label": "FAQ resmi",
+          "url": "https://pone.rs/faq"
+        },
+        {
+          "label": "API resmi",
+          "url": "https://pone.rs/api"
+        }
+      ]
+    },
+    {
+      "id": "fileditch",
+      "name": "FileDitch",
+      "domain": "new.fileditch.com",
+      "url": "https://new.fileditch.com/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 150000000000,
+      "maxSize": "150 GB",
+      "retentionKind": "conditional",
+      "retentionLabel": "Aman selama aktif; kandidat hapus setelah 45 hari",
+      "account": "Opsional",
+      "api": "Tersedia",
+      "caution": false,
+      "features": [
+        "150 GB",
+        "Tanpa akun",
+        "Remote upload"
+      ],
+      "sources": [
+        {
+          "label": "FAQ resmi",
+          "url": "https://new.fileditch.com/faq.html"
+        },
+        {
+          "label": "API resmi",
+          "url": "https://new.fileditch.com/api.html"
+        }
+      ]
+    },
+    {
+      "id": "tempditch",
+      "name": "TempDitch",
+      "domain": "temp.fileditch.com",
+      "url": "https://temp.fileditch.com/",
+      "status": "offline",
+      "statusLabel": "Dihentikan",
+      "maxBytes": 150000000000,
+      "maxSize": "150 GB (legacy)",
+      "retentionKind": "offline",
+      "retentionLabel": "Layanan tidak tersedia",
+      "account": "Tidak berlaku",
+      "api": "Nonaktif",
+      "caution": true,
+      "features": [
+        "Legacy",
+        "Offline"
+      ],
+      "sources": [
+        {
+          "label": "Endpoint lama",
+          "url": "https://temp.fileditch.com/"
+        }
+      ]
+    },
+    {
+      "id": "0x0",
+      "name": "0x0",
+      "domain": "0x0.st",
+      "url": "https://0x0.st/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 536870912,
+      "maxSize": "512 MiB",
+      "retentionKind": "temporary",
+      "retentionLabel": "30 hari sampai 1 tahun, berdasarkan ukuran",
+      "account": "Tidak diperlukan",
+      "api": "Tersedia",
+      "caution": false,
+      "features": [
+        "Berbasis ukuran",
+        "30-365 hari",
+        "Upload anonim"
+      ],
+      "sources": [
+        {
+          "label": "Homepage resmi",
+          "url": "https://0x0.st/"
+        },
+        {
+          "label": "Source resmi",
+          "url": "https://git.0x0.st/mia/0x0"
+        }
+      ]
+    },
+    {
+      "id": "x0",
+      "name": "x0",
+      "domain": "x0.at",
+      "url": "https://x0.at/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 1073741824,
+      "maxSize": "1 GiB",
+      "retentionKind": "temporary",
+      "retentionLabel": "3 sampai 100 hari, berdasarkan ukuran",
+      "account": "Tidak diperlukan",
+      "api": "Tersedia",
+      "caution": false,
+      "features": [
+        "Berbasis ukuran",
+        "3-100 hari",
+        "Upload anonim"
+      ],
+      "sources": [
+        {
+          "label": "Homepage resmi",
+          "url": "https://x0.at/"
+        }
+      ]
+    },
+    {
+      "id": "waifuvault",
+      "name": "WaifuVault",
+      "domain": "waifuvault.moe",
+      "url": "https://waifuvault.moe/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 100000000,
+      "maxSize": "100 MB dipublikasikan",
+      "retentionKind": "temporary",
+      "retentionLabel": "30 sampai 365 hari, berdasarkan ukuran",
+      "account": "Tidak diperlukan",
+      "api": "Tersedia",
+      "caution": true,
+      "features": [
+        "Custom expiry",
+        "One-time",
+        "Password"
+      ],
+      "sources": [
+        {
+          "label": "Homepage resmi",
+          "url": "https://waifuvault.moe/"
+        },
+        {
+          "label": "Source resmi",
+          "url": "https://github.com/waifuvault/WaifuVault"
+        }
+      ]
+    },
+    {
+      "id": "gofile",
+      "name": "Gofile",
+      "domain": "gofile.io",
+      "url": "https://gofile.io/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": null,
+      "maxSize": "Tidak dipublikasikan",
+      "retentionKind": "conditional",
+      "retentionLabel": "Ephemeral; sekitar 10 hari tanpa download",
+      "account": "Tidak diperlukan; akun opsional",
+      "api": "Tersedia",
+      "caution": false,
+      "features": [
+        "Ukuran tak dipublikasikan",
+        "Ephemeral",
+        "Premium permanen"
+      ],
+      "sources": [
+        {
+          "label": "FAQ resmi",
+          "url": "https://gofile.io/faq"
+        },
+        {
+          "label": "Paket resmi",
+          "url": "https://gofile.io/premium"
+        },
+        {
+          "label": "Terms resmi",
+          "url": "https://gofile.io/terms"
+        }
+      ]
+    },
+    {
+      "id": "pixeldrain",
+      "name": "Pixeldrain",
+      "domain": "pixeldrain.com",
+      "url": "https://pixeldrain.com/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 10000000000,
+      "maxSize": "10 GB gratis",
+      "retentionKind": "conditional",
+      "retentionLabel": "60 hari setelah download terakhir",
+      "account": "Wajib untuk API upload",
+      "api": "Tersedia",
+      "caution": false,
+      "features": [
+        "10 GB gratis",
+        "60 hari inaktif",
+        "Prepaid permanen"
+      ],
+      "sources": [
+        {
+          "label": "Dokumentasi resmi",
+          "url": "https://docs.pixeldrain.com/"
+        },
+        {
+          "label": "FAQ retensi",
+          "url": "https://docs.pixeldrain.com/questions_and_answers/"
+        }
+      ]
+    },
+    {
+      "id": "buzzheavier",
+      "name": "Buzzheavier",
+      "domain": "buzzheavier.com",
+      "url": "https://buzzheavier.com/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": null,
+      "maxSize": "Tanpa limit dinyatakan",
+      "retentionKind": "conditional",
+      "retentionLabel": "Usia bertambah mengikuti jumlah download",
+      "account": "Tidak diperlukan",
+      "api": "Tersedia",
+      "caution": true,
+      "features": [
+        "Tanpa limit dinyatakan",
+        "Berbasis download",
+        "Raw PUT"
+      ],
+      "sources": [
+        {
+          "label": "Help resmi",
+          "url": "https://buzzheavier.com/help"
+        },
+        {
+          "label": "Pricing resmi",
+          "url": "https://buzzheavier.com/pricing"
+        }
+      ]
+    },
+    {
+      "id": "mixdrop",
+      "name": "Mixdrop",
+      "domain": "mixdrop.ag",
+      "url": "https://mixdrop.ag/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": null,
+      "maxSize": "Tidak dipublikasikan",
+      "retentionKind": "conditional",
+      "retentionLabel": "60 hari tanpa aktivitas",
+      "account": "Wajib",
+      "api": "Tersedia dengan API key",
+      "caution": false,
+      "features": [
+        "Video embed",
+        "Remote upload",
+        "60 hari inaktif"
+      ],
+      "sources": [
+        {
+          "label": "FAQ resmi",
+          "url": "https://mixdrop.ag/faq/"
+        },
+        {
+          "label": "API resmi",
+          "url": "https://mixdrop.ag/api"
+        }
+      ]
+    },
+    {
+      "id": "sharey",
+      "name": "Sharey",
+      "domain": "sharey.org",
+      "url": "https://sharey.org/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 100000000,
+      "maxSize": "100 MB",
+      "retentionKind": "temporary",
+      "retentionLabel": "1 jam sampai 90 hari; default 7 hari",
+      "account": "Tidak diperlukan",
+      "api": "Tersedia",
+      "caution": false,
+      "features": [
+        "Expiry pilihan",
+        "Burn after view",
+        "Password"
+      ],
+      "sources": [
+        {
+          "label": "FAQ dan API resmi",
+          "url": "https://sharey.org/faq"
+        }
+      ]
+    },
+    {
+      "id": "filester",
+      "name": "Filester",
+      "domain": "filester.me",
+      "url": "https://filester.me/",
+      "status": "beta",
+      "statusLabel": "Beta",
+      "maxBytes": 10000000000,
+      "maxSize": "10 GB",
+      "retentionKind": "conditional",
+      "retentionLabel": "35-45 hari tanpa view atau download",
+      "account": "Opsional",
+      "api": "Tersedia",
+      "caution": true,
+      "features": [
+        "10 GB",
+        "Guest upload",
+        "Resumable web upload"
+      ],
+      "sources": [
+        {
+          "label": "FAQ resmi",
+          "url": "https://filester.me/faq"
+        },
+        {
+          "label": "API resmi",
+          "url": "https://filester.me/api-docs"
+        }
+      ]
+    },
+    {
+      "id": "cloudku",
+      "name": "Cloudku",
+      "domain": "cloudkuimages.guru",
+      "url": "https://cloudkuimages.guru/",
+      "status": "offline",
+      "statusLabel": "Domain diparkir",
+      "maxBytes": 10000000000,
+      "maxSize": "10 GB (adapter legacy)",
+      "retentionKind": "offline",
+      "retentionLabel": "Tidak dapat diverifikasi",
+      "account": "Tidak dapat diverifikasi",
+      "api": "Endpoint legacy tidak aktif",
+      "caution": true,
+      "features": [
+        "Legacy",
+        "Domain diparkir",
+        "Adapter impor"
+      ],
+      "sources": [
+        {
+          "label": "Source uploader resmi",
+          "url": "https://github.com/cloudkuimages/cloudku-uploader"
+        },
+        {
+          "label": "Domain layanan",
+          "url": "https://cloudkuimages.guru/"
+        }
+      ]
+    },
+    {
+      "id": "picsur",
+      "name": "Picsur",
+      "domain": "picsur.org",
+      "url": "https://picsur.org/",
+      "status": "offline",
+      "statusLabel": "Demo tidak tersedia",
+      "maxBytes": 16000000,
+      "maxSize": "16 MB pada demo",
+      "retentionKind": "offline",
+      "retentionLabel": "5 menit pada public demo",
+      "account": "Demo anonim; self-host dapat dikonfigurasi",
+      "api": "Tersedia pada software self-host",
+      "caution": true,
+      "features": [
+        "Image only",
+        "Self-host",
+        "Tidak dipelihara"
+      ],
+      "sources": [
+        {
+          "label": "Source dan FAQ resmi",
+          "url": "https://github.com/CaramelFur/Picsur"
+        },
+        {
+          "label": "Public demo",
+          "url": "https://picsur.org/upload"
+        }
+      ]
+    },
+    {
+      "id": "quax",
+      "name": "qu.ax",
+      "domain": "qu.ax",
+      "url": "https://qu.ax/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 256000000,
+      "maxSize": "256 MB",
+      "retentionKind": "temporary",
+      "retentionLabel": "1 hari sampai 1 tahun; opsi permanen",
+      "account": "Tidak diperlukan",
+      "api": "Tersedia",
+      "caution": false,
+      "features": [
+        "Expiry pilihan",
+        "256 MB",
+        "Permanent best-effort"
+      ],
+      "sources": [
+        {
+          "label": "Homepage resmi",
+          "url": "https://qu.ax/"
+        },
+        {
+          "label": "Terms dan FAQ resmi",
+          "url": "https://qu.ax/tos"
+        }
+      ]
+    },
+    {
+      "id": "videy",
+      "name": "Videy",
+      "domain": "videy.co",
+      "url": "https://videy.co/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 100000000,
+      "maxSize": "100 MB teramati",
+      "retentionKind": "conditional",
+      "retentionLabel": "Tidak dipublikasikan; tidak dijamin permanen",
+      "account": "Tidak diperlukan",
+      "api": "Endpoint upload tersedia",
+      "caution": true,
+      "features": [
+        "Video only",
+        "MP4/MOV",
+        "CORS"
+      ],
+      "sources": [
+        {
+          "label": "Terms resmi",
+          "url": "https://videy.co/terms-of-service/"
+        },
+        {
+          "label": "Upload resmi",
+          "url": "https://videy.co/"
+        }
+      ]
+    },
+    {
+      "id": "yukisbox",
+      "name": "Yukisbox",
+      "domain": "yukiapi.site",
+      "url": "https://yukiapi.site/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 2000000000,
+      "maxSize": "2 GB",
+      "retentionKind": "permanent",
+      "retentionLabel": "Permanen secara default",
+      "account": "Tidak diperlukan",
+      "api": "POST /upload tanpa key",
+      "caution": false,
+      "features": [
+        "2 GB",
+        "Permanen",
+        "Deletion URL"
+      ],
+      "sources": [
+        {
+          "label": "Dokumentasi resmi",
+          "url": "https://yukiapi.site/llms.txt"
+        },
+        {
+          "label": "OpenAPI resmi",
+          "url": "https://yukiapi.site/openapi.json"
+        }
+      ]
+    },
+    {
+      "id": "0807",
+      "name": "0807",
+      "domain": "0807.st",
+      "url": "https://0807.st/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 10000000000,
+      "maxSize": "2 GB; chunked 10 GB",
+      "retentionKind": "permanent",
+      "retentionLabel": "Tanpa expiry jika expiry=0",
+      "account": "Tidak diperlukan; proof-of-work wajib",
+      "api": "Multipart dan chunked API",
+      "caution": false,
+      "features": [
+        "10 GB chunked",
+        "No expiry",
+        "Password"
+      ],
+      "sources": [
+        {
+          "label": "API resmi",
+          "url": "https://0807.st/api"
+        }
+      ]
+    },
+    {
+      "id": "basepic",
+      "name": "BasePic",
+      "domain": "basepic.com",
+      "url": "https://basepic.com/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 2000000000,
+      "maxSize": "2 GB web; 50 MB API",
+      "retentionKind": "permanent",
+      "retentionLabel": "Forever secara default",
+      "account": "Tidak diperlukan",
+      "api": "REST raw atau multipart tanpa key",
+      "caution": false,
+      "features": [
+        "Forever",
+        "No key",
+        "Deletion key"
+      ],
+      "sources": [
+        {
+          "label": "Dokumentasi API",
+          "url": "https://basepic.com/developers"
+        },
+        {
+          "label": "Kebijakan retensi",
+          "url": "https://basepic.com/"
+        }
+      ]
+    },
+    {
+      "id": "imglink",
+      "name": "ImgLink",
+      "domain": "imglink.cc",
+      "url": "https://imglink.cc/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 25000000,
+      "maxSize": "25 MB anonim",
+      "retentionKind": "permanent",
+      "retentionLabel": "Permanent tanpa inactivity deletion",
+      "account": "Tidak diperlukan",
+      "api": "POST /api/upload tanpa auth",
+      "caution": false,
+      "features": [
+        "25 MB",
+        "Permanent",
+        "Image/video"
+      ],
+      "sources": [
+        {
+          "label": "API resmi",
+          "url": "https://imglink.cc/wiki/api-docs"
+        },
+        {
+          "label": "Kebijakan permanen",
+          "url": "https://imglink.cc/upload/api-image-upload"
+        }
+      ]
+    },
+    {
+      "id": "img402",
+      "name": "img402",
+      "domain": "img402.dev",
+      "url": "https://img402.dev/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 10000000,
+      "maxSize": "10 MB",
+      "retentionKind": "permanent",
+      "retentionLabel": "Gratis permanen sampai 1 MB",
+      "account": "Tidak diperlukan",
+      "api": "Multipart atau base64 tanpa key",
+      "caution": false,
+      "features": [
+        "1 MB free permanent",
+        "No key",
+        "x402 optional"
+      ],
+      "sources": [
+        {
+          "label": "Dokumentasi resmi",
+          "url": "https://img402.dev/docs"
+        }
+      ]
+    },
+    {
+      "id": "deed-page",
+      "name": "deed.page",
+      "domain": "deed.page",
+      "url": "https://deed.page/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 25000000,
+      "maxSize": "25 MB per site",
+      "retentionKind": "permanent",
+      "retentionLabel": "Permanent static hosting",
+      "account": "Tidak diperlukan; token dibuat otomatis",
+      "api": "JSON/raw static publishing API",
+      "caution": false,
+      "features": [
+        "Static hosting",
+        "Permanent",
+        "No signup"
+      ],
+      "sources": [
+        {
+          "label": "Dokumentasi resmi",
+          "url": "https://deed.page/docs"
+        }
+      ]
+    },
+    {
+      "id": "postfile-demo",
+      "name": "PostFile Demo",
+      "domain": "postfile.net",
+      "url": "https://postfile.net/",
+      "status": "beta",
+      "statusLabel": "Demo aktif",
+      "maxBytes": 10000000,
+      "maxSize": "10 MB demo",
+      "retentionKind": "permanent",
+      "retentionLabel": "Tidak ada auto-expiry default",
+      "account": "Tidak diperlukan untuk endpoint demo",
+      "api": "POST /v1/demo-upload tanpa key",
+      "caution": true,
+      "features": [
+        "10 MB demo",
+        "Permanent",
+        "CDN URL"
+      ],
+      "sources": [
+        {
+          "label": "Homepage resmi",
+          "url": "https://postfile.net/"
+        },
+        {
+          "label": "API resmi",
+          "url": "https://postfile.net/docs"
+        }
+      ]
+    },
+    {
+      "id": "x402-storage",
+      "name": "x402.storage",
+      "domain": "x402.storage",
+      "url": "https://x402.storage/",
+      "status": "active",
+      "statusLabel": "Aktif berbayar",
+      "maxBytes": null,
+      "maxSize": "Tidak dibatasi (klaim)",
+      "retentionKind": "permanent",
+      "retentionLabel": "Permanent via IPFS",
+      "account": "Tidak diperlukan; wallet/payment diperlukan",
+      "api": "x402 payment API dan CLI",
+      "caution": true,
+      "features": [
+        "IPFS",
+        "Paid per file",
+        "No account"
+      ],
+      "sources": [
+        {
+          "label": "Homepage dan API",
+          "url": "https://x402.storage/"
+        }
+      ]
+    },
+    {
+      "id": "piximg",
+      "name": "Piximg",
+      "domain": "pixi.mg",
+      "url": "https://pixi.mg/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 2000000,
+      "maxSize": "2 MB anonim",
+      "retentionKind": "conditional",
+      "retentionLabel": "Disimpan sampai dihapus, tanpa jaminan permanen",
+      "account": "Tidak diperlukan untuk tier anonim",
+      "api": "POST /api tanpa token",
+      "caution": true,
+      "features": [
+        "Image only",
+        "No token",
+        "Deletion URL"
+      ],
+      "sources": [
+        {
+          "label": "API resmi",
+          "url": "https://pixi.mg/docs"
+        },
+        {
+          "label": "Terms resmi",
+          "url": "https://pixi.mg/terms"
+        }
+      ]
+    },
+    {
+      "id": "pixhost",
+      "name": "Pixhost",
+      "domain": "pixhost.cc",
+      "url": "https://pixhost.cc/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 10000000,
+      "maxSize": "10 MB",
+      "retentionKind": "conditional",
+      "retentionLabel": "Tidak ada expiry otomatis yang dipublikasikan",
+      "account": "Tidak diperlukan",
+      "api": "API v2 tanpa key",
+      "caution": true,
+      "features": [
+        "Image only",
+        "No key",
+        "Gallery API"
+      ],
+      "sources": [
+        {
+          "label": "API resmi",
+          "url": "https://pixhost.cc/api/index.html"
+        },
+        {
+          "label": "Homepage resmi",
+          "url": "https://pixhost.cc/"
+        }
+      ]
+    },
+    {
+      "id": "postimages",
+      "name": "Postimages",
+      "domain": "postimages.org",
+      "url": "https://postimages.org/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 32000000,
+      "maxSize": "32 MB anonim",
+      "retentionKind": "permanent",
+      "retentionLabel": "Tidak dihapus karena inaktivitas",
+      "account": "Tidak diperlukan untuk upload web",
+      "api": "Tidak ada API publik resmi",
+      "caution": true,
+      "features": [
+        "32 MB",
+        "No inactivity expiry",
+        "Unofficial API"
+      ],
+      "sources": [
+        {
+          "label": "FAQ resmi",
+          "url": "https://postimages.org/faq"
+        },
+        {
+          "label": "Homepage resmi",
+          "url": "https://postimages.org/"
+        }
+      ]
+    },
+    {
+      "id": "pomf-eax",
+      "name": "pomf.eax",
+      "domain": "pomf.eax.moe",
+      "url": "https://pomf.eax.moe/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 536870912,
+      "maxSize": "512 MiB",
+      "retentionKind": "conditional",
+      "retentionLabel": "Retensi tidak dipublikasikan",
+      "account": "Tidak diperlukan",
+      "api": "POST /upload.php",
+      "caution": true,
+      "features": [
+        "Pomf API",
+        "512 MiB",
+        "Best-effort"
+      ],
+      "sources": [
+        {
+          "label": "Homepage resmi",
+          "url": "https://pomf.eax.moe/"
+        },
+        {
+          "label": "FAQ resmi",
+          "url": "https://pomf.eax.moe/faq.html"
+        }
+      ]
+    },
+    {
+      "id": "616169",
+      "name": "616169",
+      "domain": "616169.xyz",
+      "url": "https://616169.xyz/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 115343360,
+      "maxSize": "110 MiB",
+      "retentionKind": "conditional",
+      "retentionLabel": "Retensi tidak dipublikasikan",
+      "account": "Tidak diperlukan",
+      "api": "Multipart/ShareX tanpa key",
+      "caution": true,
+      "features": [
+        "110 MiB",
+        "ShareX",
+        "Policy unknown"
+      ],
+      "sources": [
+        {
+          "label": "Homepage dan API",
+          "url": "https://616169.xyz/"
+        }
+      ]
+    },
+    {
+      "id": "share-cyx",
+      "name": "share.cyx",
+      "domain": "share.cyx.su",
+      "url": "https://share.cyx.su/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 2000000000,
+      "maxSize": "2 GB",
+      "retentionKind": "conditional",
+      "retentionLabel": "Retensi tidak dipublikasikan",
+      "account": "Tidak diperlukan",
+      "api": "POST /upload tanpa key",
+      "caution": true,
+      "features": [
+        "2 GB",
+        "Anonymous API",
+        "Policy unknown"
+      ],
+      "sources": [
+        {
+          "label": "Homepage dan API",
+          "url": "https://share.cyx.su/"
+        }
+      ]
+    },
+    {
+      "id": "fuwafuwa",
+      "name": "fuwafuwa",
+      "domain": "p.fuwafuwa.moe",
+      "url": "https://p.fuwafuwa.moe/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": null,
+      "maxSize": "Tidak dipublikasikan",
+      "retentionKind": "conditional",
+      "retentionLabel": "Retensi tidak dipublikasikan",
+      "account": "Tidak diperlukan",
+      "api": "Pomf-compatible endpoint",
+      "caution": true,
+      "features": [
+        "Pomf-compatible",
+        "Anonymous",
+        "Policy unknown"
+      ],
+      "sources": [
+        {
+          "label": "Homepage resmi",
+          "url": "https://p.fuwafuwa.moe/"
+        }
+      ]
+    },
+    {
+      "id": "f2h",
+      "name": "F2H",
+      "domain": "f2h.io",
+      "url": "https://f2h.io/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 1000000000,
+      "maxSize": "1 GB",
+      "retentionKind": "permanent",
+      "retentionLabel": "Forever jika expiry tidak dipilih",
+      "account": "Tidak diperlukan",
+      "api": "API publik belum terkonfirmasi",
+      "caution": false,
+      "features": [
+        "1 GB",
+        "Tanpa login",
+        "Forever default"
+      ],
+      "sources": [
+        {
+          "label": "Homepage dan FAQ resmi",
+          "url": "https://f2h.io/"
+        },
+        {
+          "label": "Terms resmi",
+          "url": "https://f2h.io/pages/terms"
+        }
+      ]
+    },
+    {
+      "id": "pomf-pyon",
+      "name": "Pomf (pyon)",
+      "domain": "pyon.eu.org",
+      "url": "https://pyon.eu.org/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": null,
+      "maxSize": "Tidak dipublikasikan",
+      "retentionKind": "permanent",
+      "retentionLabel": "Indefinite jika memilih Never",
+      "account": "Tidak diperlukan",
+      "api": "POST /upload.php tanpa autentikasi",
+      "caution": true,
+      "features": [
+        "Never",
+        "Tanpa login",
+        "Chunked upload"
+      ],
+      "sources": [
+        {
+          "label": "Homepage resmi",
+          "url": "https://pyon.eu.org/"
+        },
+        {
+          "label": "API resmi",
+          "url": "https://pyon.eu.org/docs"
+        },
+        {
+          "label": "Terms retensi",
+          "url": "https://pyon.eu.org/tos"
+        }
+      ]
+    },
+    {
+      "id": "imgyx",
+      "name": "ImgyX",
+      "domain": "imgyx.pages.dev",
+      "url": "https://imgyx.pages.dev/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 20000000,
+      "maxSize": "20 MB",
+      "retentionKind": "permanent",
+      "retentionLabel": "Disimpan indefinite",
+      "account": "Tidak diperlukan",
+      "api": "POST /api/upload tanpa autentikasi",
+      "caution": false,
+      "features": [
+        "20 MB",
+        "Indefinite",
+        "Tanpa login",
+        "CORS"
+      ],
+      "sources": [
+        {
+          "label": "API dan FAQ resmi",
+          "url": "https://imgyx.pages.dev/docs"
+        },
+        {
+          "label": "Terms resmi",
+          "url": "https://imgyx.pages.dev/terms"
+        },
+        {
+          "label": "Privacy resmi",
+          "url": "https://imgyx.pages.dev/privacy"
+        }
+      ]
+    },
+    {
+      "id": "anonmp4",
+      "name": "AnonMP4",
+      "domain": "anonmp4.to",
+      "url": "https://anonmp4.to/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 20000000000,
+      "maxSize": "20 GB (klaim)",
+      "retentionKind": "permanent",
+      "retentionLabel": "Video disimpan indefinite",
+      "account": "Tidak diperlukan; tanpa email",
+      "api": "API tanpa key; backend anonmp4api.xyz",
+      "caution": true,
+      "features": [
+        "Video only",
+        "20 GB klaim",
+        "Indefinite",
+        "Tanpa login"
+      ],
+      "sources": [
+        {
+          "label": "Homepage resmi",
+          "url": "https://anonmp4.to/"
+        },
+        {
+          "label": "Kebijakan retensi",
+          "url": "https://anonmp4.to/privacy"
+        },
+        {
+          "label": "API resmi",
+          "url": "https://anonmp4.to/api-docs"
+        }
+      ]
+    },
+    {
+      "id": "imgbox",
+      "name": "imgbox",
+      "domain": "imgbox.com",
+      "url": "https://imgbox.com/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 10000000,
+      "maxSize": "10 MB per gambar",
+      "retentionKind": "permanent",
+      "retentionLabel": "Lifetime menurut FAQ",
+      "account": "Tidak diperlukan",
+      "api": "API publik belum terkonfirmasi",
+      "caution": false,
+      "features": [
+        "Image only",
+        "10 MB",
+        "Lifetime",
+        "Tanpa login"
+      ],
+      "sources": [
+        {
+          "label": "FAQ resmi",
+          "url": "https://imgbox.com/help"
+        },
+        {
+          "label": "Terms resmi",
+          "url": "https://imgbox.com/tos"
+        }
+      ]
+    },
+    {
+      "id": "8upload",
+      "name": "8upload",
+      "domain": "8upload.com",
+      "url": "https://8upload.com/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 12000000,
+      "maxSize": "12 MB per gambar",
+      "retentionKind": "permanent",
+      "retentionLabel": "Tanpa batas waktu",
+      "account": "Tidak diperlukan",
+      "api": "API publik belum terkonfirmasi",
+      "caution": false,
+      "features": [
+        "Image only",
+        "12 MB",
+        "Tanpa expiry",
+        "Tanpa login"
+      ],
+      "sources": [
+        {
+          "label": "Homepage resmi",
+          "url": "https://8upload.com/"
+        },
+        {
+          "label": "FAQ resmi",
+          "url": "https://8upload.com/help.php"
+        },
+        {
+          "label": "Terms resmi",
+          "url": "https://8upload.com/terms.php"
+        }
+      ]
+    },
+    {
+      "id": "imagebam",
+      "name": "ImageBam",
+      "domain": "imagebam.com",
+      "url": "https://imagebam.com/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": null,
+      "maxSize": "Belum terkonfirmasi",
+      "retentionKind": "permanent",
+      "retentionLabel": "Forever menurut halaman storage",
+      "account": "Tidak diperlukan untuk upload web",
+      "api": "Endpoint web internal; API publik belum terkonfirmasi",
+      "caution": true,
+      "features": [
+        "Image only",
+        "Forever klaim",
+        "ZIP batch",
+        "Tanpa login"
+      ],
+      "sources": [
+        {
+          "label": "Homepage dan storage",
+          "url": "https://imagebam.com/"
+        },
+        {
+          "label": "Terms resmi",
+          "url": "https://imagebam.com/tou"
+        }
+      ]
+    },
+    {
+      "id": "imgbly",
+      "name": "ImgBly",
+      "domain": "imgbly.com",
+      "url": "https://www.imgbly.com/en",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 20000000,
+      "maxSize": "20 MB per gambar",
+      "retentionKind": "permanent",
+      "retentionLabel": "Unlimited time pada uploader guest",
+      "account": "Tidak diperlukan untuk web; API berbayar memerlukan akun",
+      "api": "API akun/berbayar diiklankan; referensi publik belum terkonfirmasi",
+      "caution": true,
+      "features": [
+        "Image only",
+        "20 MB",
+        "Unlimited time",
+        "Tanpa login"
+      ],
+      "sources": [
+        {
+          "label": "Uploader guest resmi",
+          "url": "https://www.imgbly.com/en"
+        },
+        {
+          "label": "Terms resmi",
+          "url": "https://imgbly.com/en/page/terms-of-service"
+        },
+        {
+          "label": "Privacy resmi",
+          "url": "https://imgbly.com/en/page/privacy-policy"
+        }
+      ]
+    },
+    {
+      "id": "pictureurl",
+      "name": "Picture URL",
+      "domain": "pictureurl.com",
+      "url": "https://pictureurl.com/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 5000000,
+      "maxSize": "5 MB tersimpan",
+      "retentionKind": "permanent",
+      "retentionLabel": "URL permanen tanpa expiry",
+      "account": "Tidak diperlukan untuk web; token API berasal dari akun",
+      "api": "REST API memakai bearer token akun",
+      "caution": false,
+      "features": [
+        "Image only",
+        "5 MB",
+        "Permanent URL",
+        "Tanpa login"
+      ],
+      "sources": [
+        {
+          "label": "Homepage dan FAQ resmi",
+          "url": "https://pictureurl.com/"
+        },
+        {
+          "label": "Terms resmi",
+          "url": "https://pictureurl.com/terms"
+        },
+        {
+          "label": "API resmi",
+          "url": "https://pictureurl.com/docs/quickstart"
+        }
+      ]
+    },
+    {
+      "id": "oh-my-share",
+      "name": "Oh My Share",
+      "domain": "openanthropic.com",
+      "url": "https://openanthropic.com/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 5000000,
+      "maxSize": "5 MB via web",
+      "retentionKind": "permanent",
+      "retentionLabel": "Permanent jika dipilih",
+      "account": "Tidak diperlukan untuk HTML/kode; multi-file memerlukan akun",
+      "api": "MCP upload anonim tersedia",
+      "caution": true,
+      "features": [
+        "HTML/code only",
+        "Permanent pilihan",
+        "MCP",
+        "Tanpa login"
+      ],
+      "sources": [
+        {
+          "label": "Homepage resmi",
+          "url": "https://openanthropic.com/"
+        },
+        {
+          "label": "API dan MCP resmi",
+          "url": "https://openanthropic.com/auth.md"
+        },
+        {
+          "label": "Terms resmi",
+          "url": "https://openanthropic.com/terms"
+        }
+      ]
+    },
+    {
+      "id": "directupload",
+      "name": "Directupload",
+      "domain": "directupload.eu",
+      "url": "https://www.directupload.eu/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 8000000,
+      "maxSize": "8 MB per gambar",
+      "retentionKind": "conditional",
+      "retentionLabel": "Minimal 1 tahun; diperpanjang oleh akses",
+      "account": "Tidak diperlukan; lifetime hanya untuk akun",
+      "api": "API publik belum terkonfirmasi",
+      "caution": false,
+      "features": [
+        "Image only",
+        "Minimal 1 tahun",
+        "365+ hari",
+        "Tanpa login"
+      ],
+      "sources": [
+        {
+          "label": "Uploader guest resmi",
+          "url": "https://www.directupload.net/"
+        },
+        {
+          "label": "FAQ retensi resmi",
+          "url": "https://www.directupload.eu/faq/"
+        }
+      ]
+    },
+    {
+      "id": "gifyu",
+      "name": "Gifyu",
+      "domain": "gifyu.com",
+      "url": "https://gifyu.com/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 100000000,
+      "maxSize": "100 MB per gambar",
+      "retentionKind": "temporary",
+      "retentionLabel": "1 tahun sejak upload guest",
+      "account": "Tidak diperlukan untuk web; lifetime hanya untuk akun",
+      "api": "API atas permintaan; autentikasi belum terkonfirmasi",
+      "caution": true,
+      "features": [
+        "Image only",
+        "100 MB",
+        "1 tahun",
+        "365+ hari",
+        "Tanpa login"
+      ],
+      "sources": [
+        {
+          "label": "Terms retensi guest",
+          "url": "https://gifyu.com/page/tos"
+        },
+        {
+          "label": "Homepage resmi",
+          "url": "https://gifyu.com/"
+        },
+        {
+          "label": "Tentang layanan",
+          "url": "https://gifyu.com/page/about-us"
+        }
+      ]
+    },
+    {
+      "id": "picturetolink",
+      "name": "PictureToLink",
+      "domain": "picturetolink.com",
+      "url": "https://picturetolink.com/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 25000000,
+      "maxSize": "25 MB per gambar",
+      "retentionKind": "conditional",
+      "retentionLabel": "12 bulan tanpa view",
+      "account": "Tidak diperlukan; tanpa email",
+      "api": "API publik belum terkonfirmasi",
+      "caution": true,
+      "features": [
+        "Image only",
+        "12 bulan inaktif",
+        "365+ hari",
+        "Tanpa login"
+      ],
+      "sources": [
+        {
+          "label": "Homepage dan FAQ resmi",
+          "url": "https://picturetolink.com/"
+        }
+      ]
+    },
+    {
+      "id": "meowbox",
+      "name": "MeowBox",
+      "domain": "meowbox.dpdns.org",
+      "url": "https://meowbox.dpdns.org/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 25000000,
+      "maxSize": "25 MB (GIF 20 MB)",
+      "retentionKind": "permanent",
+      "retentionLabel": "Permanen secara default",
+      "account": "Tidak diperlukan untuk web maupun API",
+      "api": "POST /user/api.php; unggah file atau impor URL tanpa key akun",
+      "caution": false,
+      "features": [
+        "File umum",
+        "Tanpa login",
+        "Permanen default"
+      ],
+      "sources": [
+        {
+          "label": "FAQ resmi",
+          "url": "https://meowbox.dpdns.org/faq"
+        },
+        {
+          "label": "API resmi",
+          "url": "https://meowbox.dpdns.org/guides/file-sharing-api"
+        },
+        {
+          "label": "Kebijakan privasi",
+          "url": "https://meowbox.dpdns.org/legal"
+        }
+      ]
+    },
+    {
+      "id": "pixelhop",
+      "name": "PixelHop",
+      "domain": "pixel.hel.ink",
+      "url": "https://pixel.hel.ink/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 20000000,
+      "maxSize": "20 MB per file",
+      "retentionKind": "permanent",
+      "retentionLabel": "Permanen jika tanpa expiry",
+      "account": "Tidak diperlukan untuk upload web atau API guest",
+      "api": "POST /api/v1/upload tanpa key; menghasilkan tautan hapus privat",
+      "caution": true,
+      "features": [
+        "Gambar, video, PDF",
+        "Tanpa login",
+        "API tanpa key"
+      ],
+      "sources": [
+        {
+          "label": "FAQ retensi",
+          "url": "https://pixel.hel.ink/faq"
+        },
+        {
+          "label": "API resmi",
+          "url": "https://pixel.hel.ink/docs"
+        },
+        {
+          "label": "Terms dan privasi",
+          "url": "https://pixel.hel.ink/legal"
+        }
+      ]
+    },
+    {
+      "id": "dbimg",
+      "name": "dbimg",
+      "domain": "dbimg.app",
+      "url": "https://dbimg.app/en",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 75000000,
+      "maxSize": "75 MB per file",
+      "retentionKind": "permanent",
+      "retentionLabel": "Tanpa batas waktu untuk guest",
+      "account": "Tidak diperlukan untuk web; API dan ShareX memerlukan akun",
+      "api": "POST /api/upload memerlukan Bearer key akun",
+      "caution": true,
+      "features": [
+        "Gambar, video, audio",
+        "Guest web",
+        "API akun"
+      ],
+      "sources": [
+        {
+          "label": "FAQ resmi",
+          "url": "https://dbimg.app/en/faq"
+        },
+        {
+          "label": "Kebijakan retensi",
+          "url": "https://dbimg.app/en/privacy"
+        },
+        {
+          "label": "API resmi",
+          "url": "https://dbimg.app/en/developers"
+        }
+      ]
+    },
+    {
+      "id": "imge",
+      "name": "im.ge",
+      "domain": "im.ge",
+      "url": "https://im.ge/upload",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 33554432,
+      "maxSize": "32 MiB per gambar",
+      "retentionKind": "permanent",
+      "retentionLabel": "Sampai dihapus, tanpa timer default",
+      "account": "Tidak diperlukan untuk web; API upload memerlukan akun",
+      "api": "POST /api/v1/upload memakai Bearer atau X-API-Key",
+      "caution": true,
+      "features": [
+        "Image only",
+        "32 MiB guest",
+        "API akun"
+      ],
+      "sources": [
+        {
+          "label": "Panduan upload guest",
+          "url": "https://im.ge/help"
+        },
+        {
+          "label": "Batas per tier",
+          "url": "https://im.ge/api/v1/formats"
+        },
+        {
+          "label": "Kebijakan retensi",
+          "url": "https://im.ge/privacy#data-retention"
+        },
+        {
+          "label": "API resmi",
+          "url": "https://im.ge/developers"
+        }
+      ]
+    },
+    {
+      "id": "goopics",
+      "name": "GooPics",
+      "domain": "goopics.net",
+      "url": "https://goopics.net/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 15000000,
+      "maxSize": "15 MB per gambar",
+      "retentionKind": "permanent",
+      "retentionLabel": "Tidak ada batas waktu menurut FAQ",
+      "account": "Tidak diperlukan untuk upload web",
+      "api": "API publik belum terkonfirmasi",
+      "caution": false,
+      "features": [
+        "Image only",
+        "15 MB",
+        "Tanpa kompresi",
+        "Tanpa login"
+      ],
+      "sources": [
+        {
+          "label": "Uploader resmi",
+          "url": "https://goopics.net/"
+        },
+        {
+          "label": "FAQ resmi",
+          "url": "https://goopics.net/faq"
+        }
+      ]
+    },
+    {
+      "id": "html-cafe",
+      "name": "HTML.cafe",
+      "domain": "html.cafe",
+      "url": "https://html.cafe/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": null,
+      "maxSize": "Tidak dipublikasikan",
+      "retentionKind": "permanent",
+      "retentionLabel": "Tautan permanen setelah Save",
+      "account": "Tidak diperlukan; ada pemeriksaan manusia saat menyimpan",
+      "api": "Publikasi otomatis dilarang oleh Terms",
+      "caution": true,
+      "features": [
+        "HTML/CSS/JS",
+        "Web manual",
+        "Tanpa login"
+      ],
+      "sources": [
+        {
+          "label": "Editor resmi",
+          "url": "https://html.cafe/"
+        },
+        {
+          "label": "Terms resmi",
+          "url": "https://html.cafe/terms.html"
+        }
+      ]
+    },
+    {
+      "id": "pastebin-ai",
+      "name": "Pastebin.ai",
+      "domain": "pastebin.ai",
+      "url": "https://pastebin.ai/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 1000000,
+      "maxSize": "1 MB teks UTF-8",
+      "retentionKind": "permanent",
+      "retentionLabel": "Permanen jika memilih Never",
+      "account": "Tidak diperlukan untuk paste guest",
+      "api": "POST /api/v1/pastes tanpa token; simpan delete_token",
+      "caution": true,
+      "features": [
+        "Teks dan kode",
+        "Never opsional",
+        "API tanpa key"
+      ],
+      "sources": [
+        {
+          "label": "API resmi",
+          "url": "https://pastebin.ai/api-docs"
+        },
+        {
+          "label": "OpenAPI",
+          "url": "https://pastebin.ai/openapi.json"
+        },
+        {
+          "label": "Kebijakan retensi",
+          "url": "https://pastebin.ai/privacy"
+        }
+      ]
+    },
+    {
+      "id": "pastyx",
+      "name": "PastyX",
+      "domain": "pastyx.pages.dev",
+      "url": "https://pastyx.pages.dev/",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 1000000,
+      "maxSize": "1 MB per paste",
+      "retentionKind": "permanent",
+      "retentionLabel": "Never secara default",
+      "account": "Tidak diperlukan untuk web maupun API",
+      "api": "POST /api/paste tanpa akun; edit dan hapus memakai editKey",
+      "caution": false,
+      "features": [
+        "Markdown dan teks",
+        "Never default",
+        "API tanpa key akun"
+      ],
+      "sources": [
+        {
+          "label": "Dokumentasi dan API",
+          "url": "https://pastyx.pages.dev/docs"
+        },
+        {
+          "label": "Terms resmi",
+          "url": "https://pastyx.pages.dev/terms"
+        }
+      ]
+    },
+    {
+      "id": "notehop",
+      "name": "NoteHop",
+      "domain": "note.hel.ink",
+      "url": "https://note.hel.ink/new",
+      "status": "active",
+      "statusLabel": "Aktif",
+      "maxBytes": 1048576,
+      "maxSize": "1 MiB isi catatan",
+      "retentionKind": "permanent",
+      "retentionLabel": "Isi catatan permanen jika memilih Always",
+      "account": "Tidak diperlukan; API memakai kredensial pengelolaan buatan klien",
+      "api": "POST /api/notes; field admin dan write adalah bukti, bukan key akun",
+      "caution": true,
+      "features": [
+        "Catatan dan kode",
+        "Always opsional",
+        "API guest"
+      ],
+      "sources": [
+        {
+          "label": "Editor guest",
+          "url": "https://note.hel.ink/new"
+        },
+        {
+          "label": "FAQ resmi",
+          "url": "https://note.hel.ink/faq"
+        },
+        {
+          "label": "Referensi API v1.6.0",
+          "url": "https://github.com/navi-crwn/NoteHop/blob/v1.6.0/docs/REFERENCE.md#api"
+        },
+        {
+          "label": "Batas dan retensi pada source v1.6.0",
+          "url": "https://github.com/navi-crwn/NoteHop/blob/v1.6.0/internal/app/notes.go"
+        }
+      ]
+    }
+  ]
+}
