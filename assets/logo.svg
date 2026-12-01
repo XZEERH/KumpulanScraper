@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">KumpulanScraper logo</title>
+  <desc id="logoDesc">A stack of collected pages with one item being extracted from it.</desc>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111c2b"/>
+      <stop offset="1" stop-color="#0b121c"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7d9bff"/>
+      <stop offset="0.55" stop-color="#6c8cff"/>
+      <stop offset="1" stop-color="#35c2e0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6c8cff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#6c8cff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cut">
+      <rect x="0" y="0" width="256" height="256" rx="56"/>
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="256" height="256" rx="56" fill="url(#tile)"/>
+  <g clip-path="url(#cut)">
+    <circle cx="128" cy="132" r="104" fill="url(#glow)"/>
+    <g transform="rotate(-9 128 128)">
+      <rect x="80" y="68" width="112" height="86" rx="16" fill="#a96cff" fill-opacity="0.38"/>
+      <rect x="70" y="86" width="116" height="88" rx="16" fill="#6c8cff" fill-opacity="0.55"/>
+      <rect x="58" y="104" width="122" height="90" rx="18" fill="url(#front)"/>
+      <rect x="80" y="128" width="58" height="9" rx="4.5" fill="#0b121c" fill-opacity="0.55"/>
+      <rect x="80" y="146" width="40" height="9" rx="4.5" fill="#0b121c" fill-opacity="0.35"/>
+      <rect x="80" y="164" width="24" height="9" rx="4.5" fill="#0b121c" fill-opacity="0.28"/>
+      <circle cx="156" cy="168" r="8" fill="#ffd166"/>
+    </g>
+    <g fill="none" stroke="#ffd166" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M186 86h20v20"/>
+      <path d="M206 86 176 116"/>
+    </g>
+    <circle cx="206" cy="86" r="4.5" fill="#ffd166"/>
+  </g>
+  <rect x="1.5" y="1.5" width="253" height="253" rx="54.5" fill="none" stroke="#2c3f59" stroke-width="3"/>
+</svg>

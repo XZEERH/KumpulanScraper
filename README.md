@@ -1,6 +1,10 @@
+<img src="assets/logo.svg" alt="Logo KumpulanScraper" width="88" height="88">
+
 # KumpulanScraper
 
 [Bahasa Indonesia](README.md) · [English](README.en.md)
+
+![KumpulanScraper: 1.014 skrip Node.js dalam 10 kategori](assets/banner.svg)
 
 Kumpulan **1.014 skrip Node.js** untuk mencari data publik, menjelajahi katalog, mengambil tautan media, membuat konten, dan berbagi file. Lihat daftar file di [`scrapers/`](scrapers/).
 

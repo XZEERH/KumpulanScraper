@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="title">KumpulanScraper</title>
+  <desc id="desc">1,014 Node.js scrapers across 10 categories: AI and audio 146, entertainment and games 145, search and catalogs 137, images and design 122, utilities 121, news and public data 119, media and downloads 103, Islamic and culture 60, legacy 47, uploader and CDN 14.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1520"/>
+      <stop offset="1" stop-color="#142132"/>
+    </linearGradient>
+    <linearGradient id="logoTile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111c2b"/>
+      <stop offset="1" stop-color="#0b121c"/>
+    </linearGradient>
+    <linearGradient id="logoFront" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7d9bff"/>
+      <stop offset="0.55" stop-color="#6c8cff"/>
+      <stop offset="1" stop-color="#35c2e0"/>
+    </linearGradient>
+    <radialGradient id="logoGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6c8cff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#6c8cff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="logoCut">
+      <rect x="0" y="0" width="256" height="256" rx="56"/>
+    </clipPath>
+    <clipPath id="barClip">
+      <rect x="80" y="200" width="1040" height="28" rx="14"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="17.5" fill="none" stroke="#24344a"/>
+  <g transform="translate(80 46) scale(0.34)">
+    <rect x="0" y="0" width="256" height="256" rx="56" fill="url(#logoTile)"/>
+    <g clip-path="url(#logoCut)">
+      <circle cx="128" cy="132" r="104" fill="url(#logoGlow)"/>
+      <g transform="rotate(-9 128 128)">
+        <rect x="80" y="68" width="112" height="86" rx="16" fill="#a96cff" fill-opacity="0.38"/>
+        <rect x="70" y="86" width="116" height="88" rx="16" fill="#6c8cff" fill-opacity="0.55"/>
+        <rect x="58" y="104" width="122" height="90" rx="18" fill="url(#logoFront)"/>
+        <rect x="80" y="128" width="58" height="9" rx="4.5" fill="#0b121c" fill-opacity="0.55"/>
+        <rect x="80" y="146" width="40" height="9" rx="4.5" fill="#0b121c" fill-opacity="0.35"/>
+        <rect x="80" y="164" width="24" height="9" rx="4.5" fill="#0b121c" fill-opacity="0.28"/>
+        <circle cx="156" cy="168" r="8" fill="#ffd166"/>
+      </g>
+      <g fill="none" stroke="#ffd166" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M186 86h20v20"/>
+        <path d="M206 86 176 116"/>
+      </g>
+      <circle cx="206" cy="86" r="4.5" fill="#ffd166"/>
+    </g>
+    <rect x="1.5" y="1.5" width="253" height="253" rx="54.5" fill="none" stroke="#2c3f59" stroke-width="3"/>
+  </g>
+  <text x="188" y="88" fill="#f2f6fb" font-size="42" font-weight="700" letter-spacing="-0.5">KumpulanScraper</text>
+  <text x="188" y="127" fill="#8ea3bd" font-size="18">1,014 Node.js scrapers · 10 categories · CLI and CommonJS</text>
+  <g clip-path="url(#barClip)">
+    <rect x="80" y="200" width="149.74" height="28" fill="#6c8cff"/>
+    <rect x="229.74" y="200" width="148.72" height="28" fill="#a96cff"/>
+    <rect x="378.46" y="200" width="140.51" height="28" fill="#ff6c9c"/>
+    <rect x="518.97" y="200" width="125.13" height="28" fill="#ff9f5a"/>
+    <rect x="644.10" y="200" width="124.10" height="28" fill="#ffd166"/>
+    <rect x="768.20" y="200" width="122.05" height="28" fill="#4fd1a5"/>
+    <rect x="890.25" y="200" width="105.64" height="28" fill="#35c2e0"/>
+    <rect x="995.89" y="200" width="61.54" height="28" fill="#8fbf6b"/>
+    <rect x="1057.43" y="200" width="48.21" height="28" fill="#8b9bb4"/>
+    <rect x="1105.64" y="200" width="14.36" height="28" fill="#5a6b85"/>
+  </g>
+  <g font-size="14" fill="#c7d4e4">
+    <rect x="80" y="259" width="10" height="10" rx="3" fill="#6c8cff"/>
+    <text x="96" y="268">AI &amp; audio</text>
+    <text x="232" y="268" fill="#7f92a9" text-anchor="end">146</text>
+    <rect x="300" y="259" width="10" height="10" rx="3" fill="#a96cff"/>
+    <text x="316" y="268">Entertainment &amp; games</text>
+    <text x="512" y="268" fill="#7f92a9" text-anchor="end">145</text>
+    <rect x="520" y="259" width="10" height="10" rx="3" fill="#ff6c9c"/>
+    <text x="536" y="268">Search &amp; catalogs</text>
+    <text x="732" y="268" fill="#7f92a9" text-anchor="end">137</text>
+    <rect x="740" y="259" width="10" height="10" rx="3" fill="#ff9f5a"/>
+    <text x="756" y="268">Images &amp; design</text>
+    <text x="952" y="268" fill="#7f92a9" text-anchor="end">122</text>
+    <rect x="960" y="259" width="10" height="10" rx="3" fill="#ffd166"/>
+    <text x="976" y="268">Utilities</text>
+    <text x="1120" y="268" fill="#7f92a9" text-anchor="end">121</text>
+    <rect x="80" y="301" width="10" height="10" rx="3" fill="#4fd1a5"/>
+    <text x="96" y="310">News &amp; public data</text>
+    <text x="232" y="310" fill="#7f92a9" text-anchor="end">119</text>
+    <rect x="300" y="301" width="10" height="10" rx="3" fill="#35c2e0"/>
+    <text x="316" y="310">Media &amp; downloads</text>
+    <text x="512" y="310" fill="#7f92a9" text-anchor="end">103</text>
+    <rect x="520" y="301" width="10" height="10" rx="3" fill="#8fbf6b"/>
+    <text x="536" y="310">Islamic &amp; culture</text>
+    <text x="732" y="310" fill="#7f92a9" text-anchor="end">60</text>
+    <rect x="740" y="301" width="10" height="10" rx="3" fill="#8b9bb4"/>
+    <text x="756" y="310">Legacy scripts</text>
+    <text x="952" y="310" fill="#7f92a9" text-anchor="end">47</text>
+    <rect x="960" y="301" width="10" height="10" rx="3" fill="#5a6b85"/>
+    <text x="976" y="310">Uploader/CDN</text>
+    <text x="1120" y="310" fill="#7f92a9" text-anchor="end">14</text>
+  </g>
+</svg>
