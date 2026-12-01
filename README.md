@@ -47,15 +47,6 @@ Semua skrip Kyio memakai satu `KYIO_API_KEY`. Atur di environment, atau isi di `
 node --env-file=.env scrapers/kyio/search/scrape-wikipedia.js --q Indonesia
 ```
 
-Katalog [Uploader/CDN](scrapers/uploader/cdn/) memakai snapshot lokal. `--live` membaca ulang `http://localhost:3000/providers.js`; `--uploaders` hanya menampilkan provider yang memiliki skrip unggah. Membaca katalog tidak mengirim file.
-
-```sh
-node scrapers/uploader/cdn/scrape-katalog.js --uploaders --retention temporary
-node scrapers/uploader/cdn/scrape-litterbox.js --file ./foto.png --expiry 1h
-```
-
-Perintah kedua **mengirim file ke layanan publik**. Unggah hanya file yang boleh dibagikan, simpan salinan sendiri, dan periksa aturan provider: misalnya, Catbox dan Litterbox mensyaratkan izin untuk penggunaan komersial.
-
 ## Pengujian
 
 `npm test` menjalankan uji offline dengan respons tiruan. `npm run test:live` bersifat opsional dan menghubungi layanan pihak ketiga.
