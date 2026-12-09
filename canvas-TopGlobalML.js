@@ -1,21 +1,12 @@
 'use strict';
 
 /**
- * MLBB Global Canvas V2
- * ---------------------
- * Satu file, siap dipakai untuk CLI / Web / REST API / Bot.
- *
- * CLI:
- *   node canvas-globalV2.js "foto.jpg|Username|10"
- *   node canvas-globalV2.js "foto.jpg|Username|10" hasil.jpg
- *
- * Module:
- *   const { generateGlobalCanvas } = require('./canvas-globalV2');
- *   const buffer = await generateGlobalCanvas({ photo: 'foto.jpg', name: 'Fanny', rank: 10 });
- *
- * Kebutuhan: Node.js 18+ dan `npm i @napi-rs/canvas`.
- * Template & badge diambil dari URL permanen, font Lato (OFL) tertanam sebagai base64.
- */
+ * Name: Canvas Top Global ML V1
+ * Creator: Razeerh
+ * Type: Canvas
+ * Description: Ya intinya canvas
+ * Note: Cara pemakaian nya "Upload foto kamu|Nama|Angka Top Global" contoh "Tes.jpg|Hayabusa|1" kalo gk rapi/gk sesuai, atur aja sendiri
+ **/
 
 const fs = require('fs');
 const path = require('path');
